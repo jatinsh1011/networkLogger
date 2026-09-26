@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #111827;
+  color: #f3f4f6;
+}
+
+.container {
+  width: 260px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 14px;
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+.domain {
+  font-size: 13px;
+  font-weight: 600;
+  color: #93c5fd;
+  word-break: break-all;
+}
+
+.count {
+  font-size: 12px;
+  color: #9ca3af;
+  margin: 4px 0 12px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  background: #374151;
+  color: #f3f4f6;
+}
+
+.btn:hover {
+  background: #4b5563;
+}
+
+.btn.primary {
+  background: #2563eb;
+}
+
+.btn.primary:hover {
+  background: #1d4ed8;
+}
+
+.btn.primary.recording {
+  background: #dc2626;
+}
+
+.btn.primary.recording:hover {
+  background: #b91c1c;
+}
+
+.btn.danger {
+  background: #7f1d1d;
+}
+
+.btn.danger:hover {
+  background: #991b1b;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.status {
+  font-size: 11px;
+  color: #9ca3af;
+  min-height: 14px;
+  margin: 4px 0 0;
+}

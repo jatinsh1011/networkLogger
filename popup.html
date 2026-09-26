@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Network Log Recorder</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Network Log Recorder</h1>
+    <div class="domain" id="domain">—</div>
+    <div class="count" id="count">0 entries recorded</div>
+
+    <button id="toggleBtn" class="btn primary">Start Recording</button>
+    <button id="downloadBtn" class="btn">Download logs</button>
+    <button id="clearBtn" class="btn danger">Clear logs</button>
+
+    <p class="status" id="status"></p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
